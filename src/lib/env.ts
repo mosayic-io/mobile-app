@@ -4,7 +4,7 @@ import Constants from 'expo-constants'
  * Unconfigured mode
  *
  * A brand-new project has no Supabase yet, so the app still boots with the
- * `.env.example` placeholders (or no `.env` at all): the home tab and the
+ * placeholders `.env` starts with (or no `.env` at all): the home tab and the
  * design preview render, and anything that needs a backend explains itself
  * at the moment it's used instead of crashing at import time. That way there
  * is something to look at before Supabase is set up. `backendConfigured` and
@@ -21,7 +21,7 @@ export function readEnv(envValue: string | undefined, extraKey: string): string 
   )
 }
 
-// `.env.example` marks every value to fill in with angle brackets, e.g.
+// A new `.env` marks every value to fill in with angle brackets, e.g.
 // `<YOUR_SUPABASE_PUBLISHABLE_KEY>` — treat those the same as missing.
 export function isPlaceholder(value: string | null | undefined): boolean {
   if (!value || value.trim().length === 0) return true

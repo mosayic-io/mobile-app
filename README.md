@@ -23,10 +23,10 @@ npm install
 
 ### 2. Configure Environment Variables
 
-Copy the example environment file:
+Rename the example environment file (never copy it: a project has a `.env` and no `.env.example`):
 
 ```bash
-cp .env.example .env
+mv .env.example .env
 ```
 
 Edit `.env` with your Supabase credentials:
@@ -85,7 +85,7 @@ npx expo start
 
 ### Runs without a backend
 
-The app boots with the `.env.example` placeholders (or no `.env` at all) so a brand-new project has something to look at: the home tab and its design preview render, and the Profile tab explains that Supabase needs connecting before you can sign in. Fill in the Supabase values and everything else lights up.
+The app boots with the placeholders `.env` starts with (or no `.env` at all) so a brand-new project has something to look at: the home tab and its design preview render, and the Profile tab explains that Supabase needs connecting before you can sign in. Fill in the Supabase values and everything else lights up.
 
 ## Environment Configuration
 

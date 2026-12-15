@@ -112,8 +112,8 @@ guard — a screen that needs a user checks `useAuthStore().user` itself (see
 provider is an adapter in `src/features/auth/providers/`, not a new store
 action. The store keeps no loading flag: each screen tracks its own pending
 state (local state, or `useMutation`), so one button's spinner never shows on
-another. The app also boots with no backend configured (the
-`.env.example` placeholders, or no `.env`): `backendConfigured` in
+another. The app also boots with no backend configured (`.env`
+still holding its `<…>` placeholders, or no `.env`): `backendConfigured` in
 `src/lib/env.ts` is false, the Supabase client throws a clear error only when
 first used, and Profile explains that Supabase needs connecting before sign-in.
 
